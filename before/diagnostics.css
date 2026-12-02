@@ -1,0 +1,338 @@
+/* Faces used by the original DIAG site: https://delightful-beet-831632.framer.app/ */
+@font-face {
+  font-family: 'DIAG Instrument';
+  src: url('https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-2zcZj1bIkNo.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DIAG Instrument';
+  src: url('https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zATjnTNgNq55w.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DIAG Geist';
+  src: url('https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4mJPby1QNtA.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DIAG Geist';
+  src: url('https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RruMImpna.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DIAG Inter';
+  src: url('https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.diag-strip,
+.diag-central,
+.diag-toggle,
+.diag-disclosure {
+  --diag-bg: #171816;
+  --diag-text: #eeece6;
+  --diag-secondary: #a6a49d;
+  --diag-brass: #a68a5b;
+  --diag-divider: #353631;
+  --diag-gutter: clamp(20px, 4vw, 64px);
+  --diag-padding: 32px;
+  --diag-font: 'DIAG Geist', Geist, Arial, sans-serif;
+  --diag-serif: 'DIAG Instrument', 'Instrument Serif', Georgia, serif;
+  font-family: var(--diag-font);
+  color: var(--diag-text);
+}
+
+.diag-strip {
+  position: relative;
+  /* Keep accordion controls above overflowing Fluid Engine image blocks. */
+  z-index: 3;
+  box-sizing: border-box;
+  width: 100%;
+  padding-block: clamp(24px, 3vw, 48px);
+  background: var(--diag-bg);
+}
+
+.diag-strip-inner {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: var(--diag-gutter);
+}
+
+/* Chapter 5's exported artwork can extend above its section on desktop. */
+.diag-strip + [data-section-id="682362913049eb0d653cde05"] {
+  padding-block-start: var(--diag-entry-space, 0px);
+}
+
+.diag-item + .diag-item {
+  border-top: 1px solid var(--diag-divider);
+}
+
+.diag-strip .diag-heading {
+  margin: 0;
+  font: inherit;
+}
+
+.diag-trigger {
+  appearance: none;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 16px;
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--diag-padding) 0;
+  border: 0;
+  background: transparent;
+  color: var(--diag-text);
+  font: 400 32px / 1.15 var(--diag-font);
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.diag-title {
+  grid-column: 1 / -1;
+  font-family: var(--diag-serif);
+  letter-spacing: -0.02em;
+}
+
+.diag-symbol {
+  color: var(--diag-brass);
+  font-size: 22px;
+  text-align: right;
+}
+
+.diag-trigger:focus-visible,
+.diag-toggle:focus-visible {
+  outline: 2px solid var(--diag-brass);
+  outline-offset: -4px;
+}
+
+.diag-panel {
+  padding: 0 0 var(--diag-padding);
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.2px;
+  color: var(--diag-secondary);
+}
+
+.diag-panel[hidden] {
+  display: none;
+}
+
+.diag-panel p,
+.diag-editorial p,
+.diag-editorial .diag-central-group {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+/* The exported site's paragraph and heading fonts are marked important. */
+.diag-panel p,
+.diag-editorial p,
+.diag-editorial .diag-central-group,
+#footer-sections .diag-disclosure {
+  font-family: var(--diag-font) !important;
+}
+
+.diag-panel p + p,
+.diag-editorial p + p {
+  margin-top: 12px;
+}
+
+.diag-decision {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--diag-divider);
+  color: var(--diag-text);
+}
+
+.diag-strip .diag-label,
+.diag-editorial .diag-label {
+  color: var(--diag-brass);
+  font-family: var(--diag-font) !important;
+  font-size: 12px;
+  font-weight: 500 !important;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+}
+
+.diag-decision .diag-label {
+  margin-bottom: 6px;
+}
+
+.diag-decision .diag-label + p {
+  margin-top: 0;
+  font-family: var(--diag-serif) !important;
+  font-size: 22px;
+  font-style: italic;
+  letter-spacing: -0.2px;
+}
+
+.coaching-packages .diag-evidence-highlight {
+  outline: 1px solid #a68a5b;
+  outline-offset: 3px;
+}
+
+.diag-central {
+  box-sizing: border-box;
+  width: 100%;
+  padding: clamp(56px, 9vw, 140px) var(--diag-gutter);
+  background: var(--diag-bg);
+}
+
+.diag-editorial {
+  max-width: 740px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.1px;
+}
+
+.diag-editorial h2 {
+  margin: 0 0 24px;
+  color: var(--diag-text);
+  font-family: var(--diag-serif) !important;
+  font-size: clamp(26px, 4vw, 44px);
+  font-weight: 400 !important;
+  letter-spacing: -0.026em;
+  line-height: 1.2;
+}
+
+.diag-editorial .diag-label {
+  margin-bottom: 12px;
+}
+
+.diag-editorial ul {
+  margin: 12px 0;
+  padding-inline-start: 1.25em;
+  list-style: disc;
+  color: var(--diag-secondary);
+}
+
+.diag-editorial .diag-central-group {
+  margin-top: 20px;
+  color: var(--diag-text);
+  font-weight: 500 !important;
+}
+
+.diag-editorial .diag-central-closing {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--diag-divider);
+  color: var(--diag-text);
+}
+
+.diag-toggle {
+  appearance: none;
+  position: fixed;
+  top: max(90px, calc(env(safe-area-inset-top) + 8px));
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  box-sizing: border-box;
+  min-height: 36px;
+  padding: 7px 10px;
+  border: 1px solid var(--diag-divider);
+  border-radius: 4px;
+  background: var(--diag-bg);
+  font-family: 'DIAG Inter', Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body.header--menu-open .diag-toggle,
+.diag-toggle[data-diag-obstructed] {
+  visibility: hidden;
+}
+
+.diag-switch {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  width: 28px;
+  height: 16px;
+  padding: 2px;
+  border: 1px solid var(--diag-secondary);
+  border-radius: 10px;
+}
+
+.diag-switch::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--diag-text);
+}
+
+.diag-toggle[aria-checked='true'] .diag-switch {
+  justify-content: flex-end;
+  border-color: var(--diag-brass);
+  background: var(--diag-brass);
+}
+
+#footer-sections .diag-disclosure {
+  --diag-font: system-ui, sans-serif;
+  margin: 0;
+  padding: 12px var(--diag-gutter);
+  background: var(--diag-bg);
+  color: var(--diag-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .diag-strip,
+  .diag-central {
+    --diag-gutter: 24px;
+  }
+
+  .diag-strip {
+    --diag-padding: 20px;
+  }
+
+  .diag-trigger {
+    font-size: 28px;
+  }
+
+  .diag-symbol {
+    font-size: 21px;
+  }
+
+  .diag-panel {
+    font-size: 17px;
+    letter-spacing: -0.1px;
+  }
+
+  .diag-decision .diag-label + p {
+    font-size: 20px;
+  }
+
+  .diag-editorial h2 {
+    letter-spacing: -0.023em;
+  }
+}
