@@ -1,0 +1,87 @@
+{
+  "components": [
+    {
+      "name": "WorthTheJourneyNav.tsx",
+      "sha256": "949973368adb7b827bf408d5d70cbaedc2c52ca8f9afd48792d0a5f4bbf51864"
+    },
+    {
+      "name": "WorthTheJourneyHero.tsx",
+      "sha256": "366a4710bbd17a5dd67e1ed672e8d7e7b7ab35e5f323fc0ab680083b001e8c46"
+    },
+    {
+      "name": "WorthTheJourneyPage.tsx",
+      "sha256": "df2c5780e77facaebcfbbffa391caecaacfbd57641d8be936d21950edf43943d"
+    }
+  ],
+  "runtime": {
+    "react": "18.3.1",
+    "reactDom": "18.3.1",
+    "file": "./assets/app-3c339db8e12ca0c4.js",
+    "sha256": "3c339db8e12ca0c4e83e510be0a7544343ef6a8dc6e29ceb7d1d1c3d8bb49800"
+  },
+  "assets": [
+    {
+      "sha256": "b1fa90b263cdac59e606976ac0a13f2c1eb6db29384c132a979cc044bb108c9f",
+      "mime": "image/png",
+      "bytes": 5800,
+      "url": "../assets/8c78b8b246cf.png",
+      "reused": true
+    },
+    {
+      "sha256": "bf314fcde9b081c805de7eb06085bab8f8f9fe01778fb44e714b5aec84417d59",
+      "mime": "font/woff2",
+      "bytes": 25872,
+      "url": "./assets/bf314fcde9b081c8.woff2",
+      "reused": false
+    },
+    {
+      "sha256": "d492ce178ab9042bd6bcad1b9ef49b1436ba5f4f833dee4a7a2ed94e9d8c922e",
+      "mime": "font/woff2",
+      "bytes": 27260,
+      "url": "./assets/d492ce178ab9042b.woff2",
+      "reused": false
+    },
+    {
+      "sha256": "f9068d0cafae60a2e6174f1f95661db8f607be55f78866b39992e51ffd48282e",
+      "mime": "image/webp",
+      "bytes": 378526,
+      "url": "../assets/8cbd1b1ba44a.png",
+      "reused": true
+    },
+    {
+      "sha256": "6f979e75eb9d6de6af2eacc0c72fd2cbe613922b27db92217dd204c8080de930",
+      "mime": "font/woff2",
+      "bytes": 26728,
+      "url": "./assets/6f979e75eb9d6de6.woff2",
+      "reused": false
+    },
+    {
+      "sha256": "5c20f2508495b5e726a10d021f0d4148f2ddc14ffbfbcd831e951a678c07e29e",
+      "mime": "font/woff2",
+      "bytes": 33224,
+      "url": "./assets/5c20f2508495b5e7.woff2",
+      "reused": false
+    },
+    {
+      "sha256": "5368b09fbed74f7f98b262fd986dca81c37792c8738d87bb85ef3b8a0ab01631",
+      "mime": "image/png",
+      "bytes": 98830,
+      "url": "../assets/3b7a79b1dfdd.png",
+      "reused": true
+    },
+    {
+      "sha256": "36f623441520aeed89cc020d978f6cbedad5e468b3b5f0d704784f41371aeccc",
+      "mime": "image/png",
+      "bytes": 176616,
+      "url": "../assets/2b2f3921ca69.png",
+      "reused": true
+    },
+    {
+      "sha256": "50baef0263a0c956cb5194f8f60a6c885b193121c46c7a151f9df07054a235a7",
+      "mime": "image/png",
+      "bytes": 5798,
+      "url": "../assets/50c470332d3f.png",
+      "reused": true
+    }
+  ]
+}

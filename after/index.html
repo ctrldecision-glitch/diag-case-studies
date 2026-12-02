@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Worth The Journey — After case study</title>
+<link rel="canonical" href="https://cases.ctrlseq.com/after/">
+<link rel="icon" href="data:,">
+<link rel="preload" href="./assets/bf314fcde9b081c8.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/d492ce178ab9042b.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/6f979e75eb9d6de6.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/5c20f2508495b5e7.woff2" as="font" type="font/woff2" crossorigin>
+<style>body{margin:0;font-size:12px}#after-root{width:100%}</style>
+<script defer src="./assets/app-3c339db8e12ca0c4.js"></script>
+</head>
+<body><div id="after-root"><div class="wtj-nav-spacer" data-wtj-nav-spacer="true" style="width:100%;min-width:0;position:relative;display:block;background:#f0eafc"><style>
+.wtj-nav-spacer { height:80.4412px; }
+@media(max-width:800px) { .wtj-nav-spacer { height:72px; } }
+
+@font-face {
+  font-family: 'WTJ Nav Sentient';
+  src: url('./assets/bf314fcde9b081c8.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'WTJ Nav Satoshi';
+  src: url('./assets/d492ce178ab9042b.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+
+.wtj-original-nav {
+  --wtj-nav-lavender: #f0eafc;
+  --wtj-nav-purple: #3a1256;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  container-type: inline-size;
+  container-name: wtj-nav;
+  background: var(--wtj-nav-lavender);
+  color: var(--wtj-nav-purple);
+  font-family: 'WTJ Nav Satoshi', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  transform: translateY(0);
+  transition: transform 160ms ease;
+}
+.wtj-original-nav[data-hidden] { transform: translateY(calc(-100% - 1px)); pointer-events: none; }
+.wtj-original-nav *, .wtj-original-nav *::before, .wtj-original-nav *::after { box-sizing: border-box; }
+.wtj-original-nav [hidden] { display: none !important; }
+.wtj-original-nav button, .wtj-original-nav a {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.wtj-original-nav :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.wtj-original-nav .wtj-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 20px clamp(24px, 4.44cqw, 64px);
+}
+.wtj-original-nav .wtj-nav-brand { display: flex; align-items: center; flex-shrink: 0; gap: 12px; }
+.wtj-original-nav .wtj-nav-symbol {
+  position: relative;
+  display: block;
+  width: 50px;
+  height: 40.4412px;
+  overflow: hidden;
+}
+.wtj-original-nav .wtj-nav-symbol img { display: block; width: 251.4706px; height: auto; max-width: none; }
+.wtj-original-nav .wtj-nav-wordmark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: clamp(208px, 19.5cqw, 281px);
+  aspect-ratio: 520 / 64;
+  font-family: 'WTJ Nav Sentient', serif;
+  font-size: clamp(26px, 2.36cqw, 34px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+.wtj-original-nav .wtj-nav-desktop { display: flex; align-items: center; gap: clamp(20px, 2.22cqw, 32px); font-size: clamp(14px, 1.25cqw, 18px); }
+.wtj-original-nav .wtj-nav-folder { position: relative; }
+.wtj-original-nav .wtj-nav-folder > button { display: flex; align-items: center; gap: 8px; }
+.wtj-original-nav .wtj-nav-chevron { width: 6px; height: 6px; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.wtj-original-nav .wtj-nav-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: -20px;
+  min-width: 208px;
+  padding: 12px 20px;
+  background: var(--wtj-nav-lavender);
+  font-size: 16px;
+  font-weight: 500;
+}
+.wtj-original-nav .wtj-nav-dropdown::before { content: ''; position: absolute; inset: -14px 0 auto; height: 14px; }
+.wtj-original-nav .wtj-nav-dropdown a { display: block; padding-block: 8px; white-space: nowrap; }
+.wtj-original-nav .wtj-nav-burger { display: none; }
+.wtj-original-nav .wtj-nav-mobile {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: calc(100dvh - var(--wtj-nav-height));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--wtj-nav-lavender);
+}
+.wtj-original-nav .wtj-nav-mobile-inner { padding: 40px 24px 48px; }
+.wtj-original-nav .wtj-nav-mobile-main, .wtj-original-nav .wtj-nav-mobile-services { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; font-size: 32px; font-weight: 500; line-height: 1.2; letter-spacing: 0; }
+.wtj-original-nav .wtj-nav-mobile-main > button { display: flex; align-items: center; gap: 20px; }
+.wtj-original-nav .wtj-nav-mobile-services .wtj-nav-back { margin-bottom: 12px; font-size: 18px; font-weight: 500; }
+.wtj-original-nav .wtj-nav-next { font-size: 24px; }
+@container wtj-nav (max-width: 800px) {
+  .wtj-original-nav .wtj-nav-inner { gap: 12px; padding: 20px 24px; }
+  .wtj-original-nav .wtj-nav-brand { gap: 8px; }
+  .wtj-original-nav .wtj-nav-symbol { width: 26px; height: 21.0294px; }
+  .wtj-original-nav .wtj-nav-symbol img { width: 130.7647px; }
+  .wtj-original-nav .wtj-nav-wordmark { width: 208px; font-size: 22px; }
+  .wtj-original-nav .wtj-nav-desktop { display: none; }
+  .wtj-original-nav .wtj-nav-burger { display: flex; width: 32px; height: 32px; flex: 0 0 32px; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+  .wtj-original-nav .wtj-nav-burger span { display: block; width: 24px; height: 2px; background: currentColor; }
+  .wtj-original-nav .wtj-nav-burger[aria-expanded='true'] span:first-child { transform: translateY(4px) rotate(45deg); }
+  .wtj-original-nav .wtj-nav-burger[aria-expanded='true'] span:last-child { transform: translateY(-4px) rotate(-45deg); }
+}
+@container wtj-nav (max-width: 360px) {
+  .wtj-original-nav .wtj-nav-inner { padding-inline: 20px; gap: 8px; }
+  .wtj-original-nav .wtj-nav-wordmark { width: 196px; }
+  .wtj-original-nav .wtj-nav-mobile-inner { padding-inline: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .wtj-original-nav { transition: none; } }
+
+/* The bar entrance is separate from the header's existing scroll hide/show transform. */
+.wtj-original-nav .wtj-nav-bar {
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.wtj-original-nav[data-nav-entered] .wtj-nav-bar { visibility: visible; transform: translateY(0); }
+html[data-wtj-after-restoring] .wtj-after-hero,
+html[data-wtj-after-restoring] .wtj-after-page { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .wtj-original-nav .wtj-nav-bar { transition: none; transform: none; } }
+</style></div><div class="wtj-after-hero" style="width:100%;height:auto;position:relative;display:block;min-width:0;container-type:inline-size;container-name:wtj-hero"><style>
+@font-face { font-family: "WTJ Framer Sentient"; src: url("./assets/bf314fcde9b081c8.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "WTJ Framer Satoshi"; src: url("./assets/d492ce178ab9042b.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "WTJ Framer Satoshi"; src: url("./assets/6f979e75eb9d6de6.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+.wtj-after-hero { --after-lavender: #f0eafc; --after-purple: #3a1256; --after-pink: #fa4287; width: 100%; margin: 0px; background: var(--after-lavender); color: var(--after-purple); font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
+.wtj-after-hero *,  .wtj-after-hero ::before,  .wtj-after-hero ::after { box-sizing: border-box; }
+.wtj-after-hero button,  .wtj-after-hero a,  .wtj-after-hero summary { -webkit-tap-highlight-color: transparent; }
+.wtj-after-hero a { color: inherit; text-decoration: none; }
+.wtj-after-hero button { color: inherit; font: inherit; }
+.wtj-after-hero :focus-visible { outline: 2px solid var(--after-purple); outline-offset: 5px; }
+ .wtj-after-hero .after-hero { --hero-gutter: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-hero .after-hero { display: grid; min-height: calc(100svh + 1px - var(--measured-header-height, 96.4412px)); grid-template-columns: minmax(0px, 1.18fr) minmax(0px, 1fr); align-items: center; column-gap: clamp(24px, 2.5cqw, 36px); width: 100%; max-width: 1440px; margin-inline: auto; padding: clamp(40px, 4.4cqw, 64px) var(--hero-gutter) 0; }
+.wtj-after-hero .after-hero-copy { min-width: 0px; padding-bottom: clamp(48px, 4.4cqw, 64px); }
+.wtj-after-hero .after-hero h1 { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(64px, 7.2cqw, 104px); font-weight: 500; line-height: 1.08; letter-spacing: -0.045em; }
+.wtj-after-hero .after-hero h1 span,  .wtj-after-hero .after-support span { display: block; }
+.wtj-after-hero .after-support { margin: 20px 0px 44px; font-size: clamp(22px, 2.1cqw, 30px); line-height: 1.4; letter-spacing: 0px; }
+.wtj-after-hero .after-cta { display: inline-flex; align-items: center; justify-content: center; width: fit-content; min-height: 56px; max-width: 100%; padding: 16px 26px; border: 0px; border-radius: 999px; background: var(--after-pink); color: rgb(255, 255, 255); font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; }
+.wtj-after-hero .after-hero-art { align-self: end; min-width: 0px; width: 100%; }
+.wtj-after-hero .after-hero-art img { display: block; width: 100%; height: auto; margin-inline: auto; }
+@container wtj-hero (max-width: 800px) {
+ .wtj-after-hero .after-hero { --hero-gutter: 24px; }
+.wtj-after-hero .after-hero { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; min-height: calc(100svh + 1px - var(--measured-header-height, 70px)); padding: 28px 0px 0px; }
+.wtj-after-hero .after-hero-copy { padding: 0 var(--hero-gutter); }
+.wtj-after-hero .after-hero h1 { font-size: clamp(42px, 11.8cqw, 68px); letter-spacing: -0.05em; }
+.wtj-after-hero .after-support { margin: 18px 0px 36px; font-size: clamp(18px, 3.2cqw, 24px); }
+.wtj-after-hero .after-cta { min-height: 54px; padding: 14px 24px; font-size: 16px; }
+.wtj-after-hero .after-hero-art { align-self: center; margin-top: 28px; }
+.wtj-after-hero .after-hero-art img { max-width: 560px; }
+}
+@container wtj-hero (max-width: 600px) {
+.wtj-after-hero .after-hero { --original-art-height: min(calc(100cqw * 1183 / 1380), calc(560px * 1183 / 1380)); --centered-art-height: calc((100cqw - 4px) * 1183 / 1263); min-height: calc(
+      100svh + 11px - var(--measured-header-height, 70px)
+      + var(--centered-art-height) - var(--original-art-height)
+    ); padding-top: 38px; }
+.wtj-after-hero .after-hero-art { width: calc(100% - 4px); overflow: hidden; }
+.wtj-after-hero .after-hero-art img { width: calc(109.264%); max-width: none; margin-inline: calc(-8.23436%) 0px; }
+}
+@font-face { font-family: "WTJ Demo Geist"; src: url("./assets/5c20f2508495b5e7.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+.wtj-after-hero a[data-demo-destination] { cursor: pointer; }
+.wtj-hero-demo-announcement { position: fixed; z-index: 1000; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(-32px + 100vw); pointer-events: none; }
+.wtj-hero-demo-notice { box-sizing: border-box; display: block; padding: 12px 16px; border: 1px solid rgb(53, 54, 49); border-radius: 4px; background: rgb(23, 24, 22); color: rgb(238, 236, 230); font-family: "WTJ Demo Geist", sans-serif; font-size: 14px; font-style: normal; font-weight: 400; line-height: 1.5; letter-spacing: normal; text-align: center; }
+.wtj-after-hero { --measured-header-height: 0px; }
+body:has([data-wtj-nav-spacer]) .wtj-after-hero { --measured-header-height: 80.4412px; }
+@media (max-width:800px) { body:has([data-wtj-nav-spacer]) .wtj-after-hero { --measured-header-height:72px; } }
+
+.wtj-after-hero:not([data-entered]) .after-hero h1 span,
+.wtj-after-hero:not([data-entered]) .after-support span { white-space:nowrap; }
+
+/* Move sharp, fully weighted text; never blur or fade its lettering. */
+.wtj-after-hero [data-hero-entrance] { visibility: hidden; }
+.wtj-after-hero[data-entered] [data-hero-entrance] { visibility: visible; }
+.wtj-after-hero .after-hero h1 > span,
+.wtj-after-hero .after-support,
+.wtj-after-hero .after-cta {
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: visibility 0s linear, transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.wtj-after-hero .after-hero h1 > span:nth-child(2) { transition-delay: 80ms; }
+.wtj-after-hero .after-support { transition-delay: 140ms; transform: translateY(6px); }
+.wtj-after-hero .after-cta { transition-delay: 200ms; transform: translateY(6px); }
+.wtj-after-hero .after-hero-art {
+  opacity: 0;
+  transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1) 100ms;
+}
+.wtj-after-hero[data-entered] .after-hero h1 > span,
+.wtj-after-hero[data-entered] .after-support,
+.wtj-after-hero[data-entered] .after-cta { visibility: visible; transform: translateY(0); }
+.wtj-after-hero[data-entered] .after-hero-art { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .wtj-after-hero .after-hero h1 > span, .wtj-after-hero .after-support,
+  .wtj-after-hero .after-cta, .wtj-after-hero .after-hero-art {
+    transition: none;
+    transition-delay: 0ms;
+    transform: none;
+  }
+}
+
+html[data-wtj-after-restoring] .wtj-after-hero,
+html[data-wtj-after-restoring] .wtj-after-page { opacity: 0; pointer-events: none; }
+</style><section class="after-hero" aria-labelledby=":R2:" aria-busy="true"><div class="after-hero-copy" data-hero-entrance="true"><h1 id=":R2:"><span>You’re good at</span> <span>what you do.</span></h1><p class="after-support"><span>You still don’t know where</span> <span>your next client will come from.</span></p><button class="after-cta" type="button" data-demo-booking="true" aria-disabled="true">Book Your Free Strategy Session</button></div><div class="after-hero-art" data-hero-entrance="true"><img src="../assets/8cbd1b1ba44a.png" width="1380" height="1183" loading="eager" fetchPriority="high" alt="Maya, worried, with one hand against her temple and tangled purple lines behind her."/></div></section></div><div class="wtj-after-page" aria-busy="true" style="width:100%;height:auto;position:relative;display:block;min-width:0;container-type:inline-size;container-name:wtj-page;visibility:hidden"><style>
+
+@font-face { font-family: "WTJ Framer Sentient"; src: url("./assets/bf314fcde9b081c8.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "WTJ Framer Satoshi"; src: url("./assets/d492ce178ab9042b.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "WTJ Framer Satoshi"; src: url("./assets/6f979e75eb9d6de6.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+.wtj-after-page { --after-lavender: #f0eafc; --after-purple: #3a1256; --after-pink: #fa4287; width: 100%; margin: 0px; background: var(--after-lavender); color: var(--after-purple); font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
+.wtj-after-page *,  .wtj-after-page ::before,  .wtj-after-page ::after { box-sizing: border-box; }
+.wtj-after-page button,  .wtj-after-page a,  .wtj-after-page summary { -webkit-tap-highlight-color: transparent; }
+.wtj-after-page a { color: inherit; text-decoration: none; }
+.wtj-after-page button { color: inherit; font: inherit; }
+.wtj-after-page :focus-visible { outline: 2px solid var(--after-purple); outline-offset: 5px; }
+.wtj-after-page .after-recognition { background: var(--after-purple); color: rgb(238, 232, 223); padding: clamp(88px, 9cqw, 136px) 40px; }
+.wtj-after-page .after-recognition-copy { max-width: 700px; margin-inline: auto; text-align: left; }
+.wtj-after-page .after-recognition-opening,  .wtj-after-page .after-recognition-close { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-weight: 500; line-height: 1.4; letter-spacing: -0.025em; text-wrap: pretty; }
+.wtj-after-page .after-recognition-opening { font-size: 32px; }
+.wtj-after-page .after-recognition-support { margin: 32px 0px 56px; font-family: "WTJ Framer Satoshi", sans-serif; font-size: 20px; font-weight: 500; line-height: 1.65; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-recognition-close { font-size: 30px; }
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-recognition { padding: 72px 24px 80px; }
+.wtj-after-page .after-recognition-opening { font-size: 26px; }
+.wtj-after-page .after-recognition-support { margin: 28px 0px 44px; font-size: 18px; }
+.wtj-after-page .after-recognition-close { font-size: 25px; }
+}
+.wtj-after-page .after-cost { padding: clamp(88px, 9cqw, 136px) 40px; background: var(--after-lavender); color: var(--after-purple); }
+.wtj-after-page .after-cost-copy { max-width: 700px; margin-inline: auto; font-family: "WTJ Framer Satoshi", sans-serif; font-size: 20px; font-weight: 500; line-height: 1.65; letter-spacing: -0.01em; text-align: left; }
+.wtj-after-page .after-cost p { margin: 0px; text-wrap: pretty; }
+.wtj-after-page .after-cost p + p { margin-top: 24px; }
+.wtj-after-page .after-cost .after-cost-total { margin-block: 48px; }
+.wtj-after-page .after-cost-intro { display: block; }
+.wtj-after-page .after-cost-figure { display: flex; align-items: baseline; gap: 18px; margin-top: 12px; font-family: "WTJ Framer Sentient", serif; font-weight: 500; line-height: 1.1; letter-spacing: -0.04em; }
+.wtj-after-page .after-cost-amount { font-size: 112px; white-space: nowrap; }
+.wtj-after-page .after-cost-behind { font-size: 40px; letter-spacing: -0.025em; }
+.wtj-after-page .after-cost .after-cost-closing { margin-top: 36px; font-family: "WTJ Framer Sentient", serif; font-size: 26px; font-weight: 500; line-height: 1.4; letter-spacing: -0.025em; }
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-cost { padding: 72px 24px 80px; }
+.wtj-after-page .after-cost-copy { font-size: 18px; }
+.wtj-after-page .after-cost .after-cost-total { margin-block: 36px; }
+.wtj-after-page .after-cost-figure { gap: 8px; margin-top: 12px; }
+.wtj-after-page .after-cost-amount { font-size: clamp(50px, 17.25cqw, 80px); }
+.wtj-after-page .after-cost-behind { font-size: clamp(22px, 6.7cqw, 30px); }
+.wtj-after-page .after-cost .after-cost-closing { margin-top: 32px; font-size: 23px; }
+}
+.wtj-after-page .after-outcomes { padding: clamp(88px, 9cqw, 136px) 40px; background: rgb(250, 248, 245); color: var(--after-purple); }
+.wtj-after-page .after-outcomes-inner { display: grid; grid-template-columns: minmax(0px, 0.95fr) minmax(0px, 1.05fr); gap: clamp(48px, 7cqw, 100px); max-width: 1120px; margin-inline: auto; }
+.wtj-after-page .after-outcomes h2 { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.15; letter-spacing: -0.035em; text-align: left; text-wrap: pretty; }
+.wtj-after-page .after-outcomes-list { min-width: 0px; padding-top: 48px; }
+.wtj-after-page .after-outcomes-list p { margin: 0px; font-family: "WTJ Framer Satoshi", sans-serif; font-size: 20px; font-weight: 500; line-height: 1.65; letter-spacing: -0.01em; text-align: left; text-wrap: pretty; }
+.wtj-after-page .after-outcomes-list p + p { margin-top: 28px; padding-top: 28px; border-top: 1px solid rgba(58, 18, 86, 0.18); }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-outcomes-inner { grid-template-columns: minmax(0px, 1fr); gap: 40px; }
+.wtj-after-page .after-outcomes h2 { max-width: 540px; }
+.wtj-after-page .after-outcomes-list { width: 84%; margin-left: 0px; padding-top: 0px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-outcomes { padding: 72px 24px 80px; }
+.wtj-after-page .after-outcomes-inner { gap: 36px; }
+.wtj-after-page .after-outcomes h2 { font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-outcomes-list { width: 100%; margin-left: 0px; }
+.wtj-after-page .after-outcomes-list p { font-size: 18px; }
+.wtj-after-page .after-outcomes-list p + p { margin-top: 26px; padding-top: 26px; }
+}
+@container wtj-page (min-width: 901px) {
+.wtj-after-page .after-outcomes h2 { position: relative; left: calc(max(0px, 50cqw - 720px) + clamp(24px, 4.44cqw, 64px) - max(40px, 50cqw - 560px)); }
+}
+.wtj-after-page .after-steps { padding-block: clamp(88px, 9cqw, 136px); background: var(--after-lavender); color: var(--after-purple); }
+.wtj-after-page .after-steps-inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-steps h2 { max-width: 800px; margin: 0px 0px clamp(48px, 5cqw, 72px); font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.15; letter-spacing: -0.035em; text-align: left; text-wrap: pretty; }
+.wtj-after-page .after-steps-flow { position: relative; max-width: none; margin-inline: auto; }
+.wtj-after-page .after-steps-grid { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); align-items: start; gap: 80px clamp(100px, 14cqw, 200px); margin: 0px; padding: 0px; list-style: none; }
+.wtj-after-page .after-step-card { position: relative; z-index: 1; min-width: 0px; max-width: 480px; padding: 0px; border: 0px; border-radius: 0px; background: transparent; font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; }
+.wtj-after-page .after-step-card:nth-child(2n) { margin-top: 200px; }
+@container wtj-page (min-width: 901px) {
+.wtj-after-page .after-step-card:nth-child(2n) { --outcomes-column-left: calc(max(40px, (100cqw - 1120px) / 2) + (min(1120px, 100cqw - 80px) - clamp(48px, 7cqw, 100px)) * 0.475 + clamp(48px, 7cqw, 100px)); --steps-frame-left: calc(max(0px, (100cqw - 1440px) / 2) + clamp(24px, 4.44cqw, 64px)); --steps-column-left: calc(var(--steps-frame-left) + (min(1440px, 100cqw) - 2 * clamp(24px, 4.44cqw, 64px) + clamp(100px, 14cqw, 200px)) / 2); left: calc(var(--outcomes-column-left) - var(--steps-column-left)); }
+}
+.wtj-after-page .after-step-number { display: block; margin-bottom: 16px; font-size: 13px; line-height: 1.4; letter-spacing: 0.06em; }
+.wtj-after-page .after-step-card h3 { margin: 0px; font-family: "WTJ Framer Satoshi", sans-serif; font-size: 22px; font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; }
+.wtj-after-page .after-step-card p { max-width: 480px; margin: 14px 0px 0px; color: rgba(58, 18, 86, 0.86); font-family: "WTJ Framer Satoshi", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-flow-links { position: absolute; inset: 0px; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.wtj-after-page .after-flow-line { fill: none; stroke: rgb(244, 76, 126); stroke-width: 1.6; stroke-linecap: round; }
+.wtj-after-page .after-flow-start,  .wtj-after-page .after-flow-arrow,  .wtj-after-page .after-flow-dot { fill: rgb(244, 76, 126); }
+.wtj-after-page .after-flow-dot { stroke: rgb(244, 76, 126); stroke-width: 1.5; }
+.wtj-after-page .after-flow-arrow { transition: opacity 0.25s; }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-step-card { max-width: none; }
+.wtj-after-page .after-steps-grid { grid-template-columns: minmax(0px, 1fr); row-gap: 64px; }
+.wtj-after-page .after-step-card:nth-child(2n) { margin-top: 0px; }
+}
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-steps-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-steps { padding-block: 72px 80px; }
+.wtj-after-page .after-steps h2 { margin-bottom: 48px; font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-step-card h3 { font-size: 21px; }
+}
+.wtj-after-page .after-proof { padding-block: clamp(88px, 9cqw, 136px); background: rgb(250, 248, 245); color: var(--after-purple); font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; }
+.wtj-after-page .after-proof-inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-proof h2 { max-width: 800px; margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.15; letter-spacing: -0.035em; text-wrap: pretty; }
+.wtj-after-page .after-proof-intro { max-width: 800px; margin: 36px 0px 0px; font-size: 20px; line-height: 1.65; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-bloomdance-columns { --proof-right-left: calc(max(40px, (100cqw - 1120px) / 2) + (min(1120px, 100cqw - 80px) - clamp(48px, 7cqw, 100px)) * 0.475 + clamp(48px, 7cqw, 100px) - max(0px, (100cqw - 1440px) / 2) - clamp(24px, 4.44cqw, 64px)); display: grid; grid-template-columns: minmax(0, calc(var(--proof-right-left) - clamp(48px, 7cqw, 100px))) minmax(0, 1fr); column-gap: clamp(48px, 7cqw, 100px); margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(58, 18, 86, 0.18); }
+.wtj-after-page .after-proof h3 { margin: 0px 0px 32px; font: 500 26px / 1.3 "WTJ Framer Satoshi", sans-serif; letter-spacing: -0.02em; }
+.wtj-after-page .after-bloomdance-changes dl { max-width: 480px; margin: 0px; }
+.wtj-after-page .after-bloomdance-changes dl > div + div { margin-top: 28px; }
+.wtj-after-page .after-bloomdance-changes dt { margin: 0px 0px 8px; font-size: 18px; line-height: 1.4; }
+.wtj-after-page .after-bloomdance-changes dd,  .wtj-after-page .after-proof-growth,  .wtj-after-page .after-rayla-context,  .wtj-after-page .after-other-results { margin: 0px; color: rgba(58, 18, 86, 0.72); font-size: 18px; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-proof-metric { display: flex; flex-direction: column; align-items: flex-start; margin: 0px; font-size: 18px; line-height: 1.6; }
+.wtj-after-page .after-proof-number { font-family: "WTJ Framer Sentient", serif; font-size: clamp(88px, 8cqw, 112px); font-weight: 500; line-height: 1; letter-spacing: -0.055em; }
+.wtj-after-page .after-proof-growth { max-width: 440px; margin-top: 24px; }
+.wtj-after-page .after-proof-metric-primary { margin-top: 48px; }
+.wtj-after-page .after-proof-metric-primary .after-proof-number { font-size: clamp(120px, 11cqw, 156px); }
+.wtj-after-page .after-business-results { margin-top: clamp(80px, 8cqw, 120px); padding-top: clamp(48px, 5cqw, 72px); border-top: 1px solid rgba(58, 18, 86, 0.18); }
+.wtj-after-page .after-business-results h2 { max-width: 600px; }
+.wtj-after-page .after-rayla-testimonial { display: grid; grid-template-columns: 80px minmax(0px, 1fr); align-items: start; gap: 24px; max-width: 1080px; margin: 40px 0px 0px; }
+.wtj-after-page .after-rayla-testimonial img { display: block; width: 80px; height: 80px; object-fit: contain; border-radius: 50%; }
+.wtj-after-page .after-rayla-testimonial blockquote { margin: 0px; font-size: 26px; line-height: 1.4; letter-spacing: -0.02em; text-wrap: pretty; }
+.wtj-after-page .after-rayla-testimonial figcaption { margin-top: 16px; color: rgba(58, 18, 86, 0.72); font-size: 16px; line-height: 1.5; }
+.wtj-after-page .after-rayla-metric { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0px 0.12em; margin: 56px 0px 16px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(48px, 6.5cqw, 88px); font-weight: 500; line-height: 1.15; letter-spacing: -0.04em; }
+.wtj-after-page .after-rayla-context { max-width: 1000px; }
+.wtj-after-page .after-other-results { margin-top: 36px; padding-top: 36px; border-top: 1px solid rgba(58, 18, 86, 0.18); }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-bloomdance-columns { grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); column-gap: 40px; }
+}
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-proof-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-proof { padding-block: 72px 80px; }
+.wtj-after-page .after-proof h2 { font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-proof-intro { margin-top: 28px; font-size: 18px; }
+.wtj-after-page .after-bloomdance-columns { grid-template-columns: minmax(0px, 1fr); row-gap: 48px; margin-top: 32px; padding-top: 32px; }
+.wtj-after-page .after-proof h3 { margin-bottom: 28px; font-size: 23px; }
+.wtj-after-page .after-rayla-testimonial { grid-template-columns: 56px minmax(0px, 1fr); gap: 16px; margin-top: 32px; }
+.wtj-after-page .after-rayla-testimonial img { width: 56px; height: 56px; }
+.wtj-after-page .after-rayla-testimonial blockquote { font-size: 21px; }
+.wtj-after-page .after-rayla-testimonial figcaption { font-size: 15px; }
+.wtj-after-page .after-rayla-metric { margin-top: 40px; font-size: clamp(27px, 8.3cqw, 48px); }
+}
+.wtj-after-page .after-coaching-support { padding-top: clamp(88px, 9cqw, 136px); background: var(--after-lavender); color: var(--after-purple); }
+.wtj-after-page .after-coaching-support-inner { display: grid; grid-template-columns: minmax(0px, 1.1fr) minmax(0px, 1fr); align-items: end; gap: clamp(32px, 4cqw, 64px); max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-coaching-support-copy { padding-bottom: clamp(72px, 7cqw, 104px); }
+.wtj-after-page .after-coaching-support h2 { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.15; letter-spacing: -0.035em; text-wrap: pretty; }
+.wtj-after-page .after-coaching-support-body { max-width: 580px; margin-top: 36px; font-family: "WTJ Framer Satoshi", sans-serif; font-size: 20px; font-weight: 500; line-height: 1.65; letter-spacing: -0.01em; }
+.wtj-after-page .after-coaching-support-body p { margin: 0px; text-wrap: pretty; }
+.wtj-after-page .after-coaching-support-body p + p { margin-top: 28px; }
+.wtj-after-page .after-coaching-support-art { position: relative; z-index: 1; min-width: 0px; align-self: end; transform: translateY(clamp(20px, 2.5cqw, 36px)); }
+.wtj-after-page .after-coaching-support-art img { display: block; width: 100%; height: auto; max-width: 600px; margin-left: auto; }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-coaching-support-inner { grid-template-columns: minmax(0px, 1fr); gap: 48px; }
+.wtj-after-page .after-coaching-support-copy { max-width: 720px; padding-bottom: 0px; }
+.wtj-after-page .after-coaching-support-art img { max-width: 520px; margin-inline: auto; }
+}
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-coaching-support-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-coaching-support { padding-top: 72px; }
+.wtj-after-page .after-coaching-support-inner { gap: 40px; }
+.wtj-after-page .after-coaching-support h2 { font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-coaching-support-body { margin-top: 28px; font-size: 18px; }
+.wtj-after-page .after-coaching-support-body p + p { margin-top: 24px; }
+}
+.wtj-after-page .after-package { padding-block: clamp(88px, 9cqw, 136px); background: var(--after-purple); color: rgb(238, 232, 223); font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; }
+.wtj-after-page .after-package-inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-package h2 { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.15; letter-spacing: -0.035em; text-wrap: pretty; }
+.wtj-after-page .after-package-intro { max-width: 800px; margin: 32px 0px 0px; color: rgba(238, 232, 223, 0.82); font-size: 20px; line-height: 1.65; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-package-columns { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); align-items: start; gap: clamp(48px, 7cqw, 100px); margin-top: clamp(48px, 5cqw, 72px); padding-top: 40px; border-top: 1px solid rgba(238, 232, 223, 0.28); }
+.wtj-after-page .after-package-price { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(88px, 10cqw, 144px); font-weight: 500; line-height: 1.1; letter-spacing: -0.055em; }
+.wtj-after-page .after-package-context { max-width: 500px; margin: 32px 0px 0px; color: rgba(238, 232, 223, 0.82); font-size: 18px; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-package-cta { display: inline-flex; align-items: center; justify-content: center; width: fit-content; min-height: 56px; max-width: 100%; margin-top: 32px; padding: 16px 26px; border: 0px; border-radius: 999px; background: var(--after-pink); color: rgb(255, 255, 255); font-family: "WTJ Framer Satoshi", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; }
+.wtj-after-page .after-package-inclusions { margin: 0px; padding: 0px; list-style: none; font-size: 18px; line-height: 1.6; letter-spacing: -0.01em; }
+.wtj-after-page .after-package-inclusions li { display: grid; grid-template-columns: 16px minmax(0px, 1fr); align-items: baseline; gap: 14px; padding-block: 24px; }
+.wtj-after-page .after-package-inclusions li:first-child { padding-top: 0px; }
+.wtj-after-page .after-package-inclusions li:last-child { padding-bottom: 0px; }
+.wtj-after-page .after-package-inclusions li + li { border-top: 1px solid rgba(238, 232, 223, 0.22); }
+.wtj-after-page .after-package-check { font-size: 16px; }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-package-columns { grid-template-columns: minmax(0px, 1fr); gap: 48px; }
+.wtj-after-page .after-package-inclusions { max-width: 680px; }
+}
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-package-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-package { padding-block: 72px 80px; }
+.wtj-after-page .after-package h2 { font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-package-intro { margin-top: 28px; font-size: 18px; }
+.wtj-after-page .after-package-columns { margin-top: 36px; padding-top: 32px; gap: 40px; }
+.wtj-after-page .after-package-price { font-size: clamp(76px, 23cqw, 96px); }
+.wtj-after-page .after-package-context { margin-top: 24px; }
+.wtj-after-page .after-package-cta { padding-inline: 22px; font-size: 16px; }
+.wtj-after-page .after-package-inclusions li { padding-block: 22px; }
+.wtj-after-page .after-package-inclusions li:first-child { padding-top: 0px; }
+.wtj-after-page .after-package-inclusions li:last-child { padding-bottom: 0px; }
+}
+.wtj-after-page .after-focus-session { padding-bottom: clamp(88px, 9cqw, 136px); background: var(--after-purple); color: rgb(238, 232, 223); font-family: "WTJ Framer Satoshi", sans-serif; font-weight: 500; }
+.wtj-after-page .after-focus-inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-focus-content { padding-top: clamp(48px, 5cqw, 72px); border-top: 1px solid rgba(238, 232, 223, 0.28); }
+.wtj-after-page .after-focus-session h2 { max-width: 680px; margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(34px, 3.1cqw, 44px); font-weight: 500; line-height: 1.2; letter-spacing: -0.035em; text-align: left; text-wrap: pretty; }
+.wtj-after-page .after-focus-columns { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); align-items: center; gap: clamp(48px, 7cqw, 100px); margin-top: 40px; }
+.wtj-after-page .after-focus-price { margin: 0px; font-family: "WTJ Framer Sentient", serif; font-size: clamp(72px, 7cqw, 104px); font-weight: 500; line-height: 1.1; letter-spacing: -0.055em; }
+.wtj-after-page .after-focus-label { margin: 12px 0px 0px; font-size: 18px; line-height: 1.6; }
+.wtj-after-page .after-focus-description { max-width: 500px; }
+.wtj-after-page .after-focus-description > p { margin: 0px; color: rgba(238, 232, 223, 0.82); font-size: 18px; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
+.wtj-after-page .after-focus-cta { display: inline-flex; align-items: center; justify-content: center; width: 100%; max-width: 440px; min-height: 56px; margin-top: 28px; padding: 15px 26px; border: 1px solid rgba(238, 232, 223, 0.8); border-radius: 999px; background: transparent; color: rgb(238, 232, 223); font-family: "WTJ Framer Satoshi", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; }
+@container wtj-page (max-width: 900px) {
+.wtj-after-page .after-focus-columns { grid-template-columns: minmax(0px, 1fr); gap: 32px; }
+}
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-focus-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-focus-session { padding-bottom: 80px; }
+.wtj-after-page .after-focus-content { padding-top: 40px; }
+.wtj-after-page .after-focus-session h2 { font-size: clamp(28px, 8.2cqw, 32px); }
+.wtj-after-page .after-focus-columns { margin-top: 32px; }
+.wtj-after-page .after-focus-price { font-size: clamp(60px, 18cqw, 72px); }
+.wtj-after-page .after-focus-cta { font-size: 16px; }
+}
+.wtj-after-page .after-closing { padding-block: clamp(88px, 9cqw, 136px); background: var(--after-lavender); color: var(--after-purple); text-align: center; }
+.wtj-after-page .after-closing-inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(24px, 4.44cqw, 64px); }
+.wtj-after-page .after-closing h2 { max-width: 960px; margin: 0px auto; font-family: "WTJ Framer Sentient", serif; font-size: clamp(42px, 3.9cqw, 56px); font-weight: 500; line-height: 1.2; letter-spacing: -0.035em; text-wrap: balance; }
+.wtj-after-page .after-closing h2 span { display: block; }
+.wtj-after-page .after-closing-cta { display: inline-flex; align-items: center; justify-content: center; width: fit-content; max-width: 100%; min-height: 56px; margin-top: 44px; padding: 16px 28px; border: 0px; border-radius: 999px; background: var(--after-pink); color: rgb(255, 255, 255); font-family: "WTJ Framer Satoshi", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; }
+.wtj-after-page .after-closing p { max-width: 560px; margin: 28px auto 0px; color: rgba(58, 18, 86, 0.72); font-family: "WTJ Framer Satoshi", sans-serif; font-size: 16px; font-weight: 500; line-height: 1.6; letter-spacing: -0.01em; text-wrap: pretty; }
+@container wtj-page (max-width: 800px) {
+.wtj-after-page .after-closing-inner { padding-inline: 24px; }
+}
+@container wtj-page (max-width: 600px) {
+.wtj-after-page .after-closing { padding-block: 72px 80px; }
+.wtj-after-page .after-closing h2 { max-width: 390px; font-size: clamp(32px, 9.75cqw, 38px); }
+.wtj-after-page .after-closing h2 span { display: inline; }
+.wtj-after-page .after-closing-cta { margin-top: 36px; padding-inline: 22px; font-size: 16px; }
+.wtj-after-page .after-closing p { margin-top: 24px; }
+}
+@font-face { font-family: "WTJ Demo Geist"; src: url("./assets/5c20f2508495b5e7.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+.wtj-after-page a[data-demo-destination] { cursor: pointer; }
+.wtj-page-demo-announcement { position: fixed; z-index: 1000; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(-32px + 100vw); pointer-events: none; }
+.wtj-page-demo-notice { box-sizing: border-box; display: block; padding: 12px 16px; border: 1px solid rgb(53, 54, 49); border-radius: 4px; background: rgb(23, 24, 22); color: rgb(238, 236, 230); font-family: "WTJ Demo Geist", sans-serif; font-size: 14px; font-style: normal; font-weight: 400; line-height: 1.5; letter-spacing: normal; text-align: center; }
+@container wtj-page (max-width:600px) {
+ .wtj-after-page .after-steps-grid { row-gap:56px; }
+ .wtj-after-page .after-flow-line { stroke-width:1.3; }
+ .wtj-after-page .after-flow-dot { stroke-width:1.2; }
+}
+</style><main><section class="after-recognition" aria-labelledby=":R3:"><div class="after-recognition-copy"><h2 class="after-recognition-opening" id=":R3:">You’ve posted on Instagram, tweaked your website, and adjusted your prices up and down.</h2><p class="after-recognition-support">A few clients come in. You get glowing feedback. For a moment, you think, ‘Okay, maybe this can work.’</p><p class="after-recognition-close">Then your calendar goes quiet again.</p></div></section><section class="after-cost"><div class="after-cost-copy"><p>Another quiet month doesn’t just mean less revenue. It means spending next month trying to recover from this one.</p><p>If your average client pays $1,000 and you&#x27;re two clients short of your monthly target, that&#x27;s $2,000 in missed revenue.</p><p class="after-cost-total"><span class="after-cost-intro">Three months at that pace, and you&#x27;re</span> <span class="after-cost-figure"><span class="after-cost-amount">$6,000</span> <span class="after-cost-behind">behind.</span></span></p><p>Now you&#x27;re not just trying to grow your business. You&#x27;re trying to catch up.</p><p>You may find yourself accepting clients you’d normally turn down, charging prices you know are too low, and taking on work you never wanted.</p><p class="after-cost-closing">The longer you wait, the harder it becomes to afford turning down the wrong clients.</p></div></section><section class="after-outcomes" aria-labelledby=":R3H1:"><div class="after-outcomes-inner"><h2 id=":R3H1:">What could be different three months from now?</h2><div class="after-outcomes-list"><p>You can quote a price that makes the work worth taking, even when your calendar isn’t full.</p><p>You have a repeatable way to attract the right clients instead of starting each month from scratch.</p><p>You can make decisions based on where you want to take your business, not what you need to do to get through this month.</p></div></div></section><section class="after-steps" aria-labelledby=":R8n:"><div class="after-steps-inner"><h2 id=":R8n:">Six steps to building a repeatable way to get clients</h2><div class="after-steps-flow"><svg class="after-flow-links" aria-hidden="true" focusable="false"></svg><ol class="after-steps-grid"><li class="after-step-card" data-wtj-step="01" data-framer-name="Step 01"><span class="after-step-number">01</span><h3>Clarify your niche and message</h3><p>We identify the clients your skills are best suited to help, what they need, and why they&#x27;d choose you over their alternatives.</p></li><li class="after-step-card" data-wtj-step="02" data-framer-name="Step 02"><span class="after-step-number">02</span><h3>Refine your offer and pricing</h3><p>We turn those needs into a defined service with a clear scope, outcome, and price based on the work involved and your revenue goals.</p></li><li class="after-step-card" data-wtj-step="03" data-framer-name="Step 03"><span class="after-step-number">03</span><h3>Build your marketing plan</h3><p>We decide where to reach those buyers, what to say to them, and which marketing activities deserve your time each week.</p></li><li class="after-step-card" data-wtj-step="04" data-framer-name="Step 04"><span class="after-step-number">04</span><h3>Organize your business</h3><p>We create a structure for your week so marketing doesn’t stop every time client work gets busy.</p></li><li class="after-step-card" data-wtj-step="05" data-framer-name="Step 05"><span class="after-step-number">05</span><h3>Put the plan into action</h3><p>We help you write marketing copy, create content, build your social media audience, and reach potential clients directly. When you get stuck between sessions, you can contact us for feedback.</p></li><li class="after-step-card" data-wtj-step="06" data-framer-name="Step 06"><span class="after-step-number">06</span><h3>Review results and refine</h3><p>We examine what&#x27;s working, what&#x27;s falling short, and where to focus next. You learn how to make those decisions yourself, even after coaching ends.</p></li></ol></div></div></section><div class="after-proof"><div class="after-proof-inner"><section class="after-bloomdance" aria-labelledby=":Ran:-bloomdance"><h2 id=":Ran:-bloomdance">How BloomDance quadrupled its revenue</h2><p class="after-proof-intro">BloomDance, a monthly dance festival in Seattle, was charging too little for the experience it offered, and its marketing was inconsistent.</p><div class="after-bloomdance-columns"><div class="after-bloomdance-changes"><h3>What we changed</h3><dl><div><dt>Pricing</dt><dd>Raised prices to reflect the value of the experience without losing attendees.</dd></div><div><dt>Marketing</dt><dd>Introduced SEO, social media, and email marketing to reach more attendees.</dd></div><div><dt>Brand and website</dt><dd>Rebuilt BloomDance&#x27;s visual identity and website to strengthen credibility.</dd></div></dl></div><div class="after-bloomdance-results"><h3>What happened next</h3><p class="after-proof-metric"><span class="after-proof-number">2.5×</span><span>revenue in the first month.</span></p><p class="after-proof-growth">Revenue continued to grow over the following eight months.</p><p class="after-proof-metric after-proof-metric-primary"><span class="after-proof-number">4×</span><span>revenue overall.</span></p></div></div></section><section class="after-business-results" aria-labelledby=":Ran:-business-results"><h2 id=":Ran:-business-results">Results from other businesses</h2><figure class="after-rayla-testimonial"><img src="../assets/3b7a79b1dfdd.png" width="300" height="300" loading="lazy" alt="Rayla Freeman"/><div><blockquote>“Since working with Worth The Journey, our profits have literally doubled.”</blockquote><figcaption>— Rayla Freeman, Print Shop Owner</figcaption></div></figure><p class="after-rayla-metric"><span>$35,000</span> <span>→</span> <span>$70,000</span></p><p class="after-rayla-context">Within a few months of working together, we helped Rayla of Northwest Theatre Press double her profits from $35,000 to $70,000.</p><p class="after-other-results">We&#x27;ve also helped therapists fill their practices and coaches, consultants, and fitness instructors grow their audiences and attract more clients.</p></section></div></div><section class="after-coaching-support" aria-labelledby=":Rcn:"><div class="after-coaching-support-inner"><div class="after-coaching-support-copy"><h2 id=":Rcn:">What happens when things don’t go to plan?</h2><div class="after-coaching-support-body"><p>If your new offer isn’t getting enquiries, we look at why. If people enquire but don’t buy, we look at what’s stopping them.</p><p>You don’t have to wait two weeks for your next coaching session to ask for feedback.</p><p>You work directly with Noé Khalfa, who has run businesses since 2014 and founded Worth The Journey.</p></div></div><div class="after-coaching-support-art"><img src="../assets/2b2f3921ca69.png" width="1190" height="1218" loading="lazy" alt="A seated business coach using a laptop, with a video-call window beside him."/></div></div></section><section class="after-package" aria-labelledby=":Ren:"><div class="after-package-inner"><h2 id=":Ren:">3-Month Coaching</h2><p class="after-package-intro">We help you build a repeatable way to attract the right clients, charge prices that make the work worthwhile, and grow your business instead of constantly trying to catch up.</p><div class="after-package-columns"><div class="after-package-investment"><p class="after-package-price">$3,000</p><p class="after-package-context">During your free strategy session, we’ll identify what needs to change and whether three months of coaching is the right fit for your business.</p><button class="after-package-cta" type="button" data-demo-booking="true" aria-disabled="true">Book Your Free Strategy Session</button></div><ul class="after-package-inclusions"><li><span class="after-package-check" aria-hidden="true">✓</span><span>One 90-minute strategy session</span></li><li><span class="after-package-check" aria-hidden="true">✓</span><span>Six 60-minute coaching sessions, every two weeks</span></li><li><span class="after-package-check" aria-hidden="true">✓</span><span>Unlimited private messaging</span></li><li><span class="after-package-check" aria-hidden="true">✓</span><span>Full access to marketing templates and strategy guides</span></li><li><span class="after-package-check" aria-hidden="true">✓</span><span>All sessions online</span></li></ul></div></div></section><section class="after-focus-session" aria-labelledby=":Rgn:"><div class="after-focus-inner"><div class="after-focus-content"><h2 id=":Rgn:">Already comfortable implementing on your own?</h2><div class="after-focus-columns"><div class="after-focus-investment"><p class="after-focus-price">$250</p><p class="after-focus-label">Focus Session</p></div><div class="after-focus-description"><p>A 90-minute strategy session and a customized roadmap for attracting clients that you can implement yourself.</p><button class="after-focus-cta" type="button" data-demo-booking="true" aria-disabled="true">Book a Focus Session</button></div></div></div></div></section><section class="after-closing" aria-labelledby=":Rin:"><div class="after-closing-inner"><h2 id=":Rin:"><span>Don&#x27;t spend another</span> <span>month trying to catch up.</span></h2><button class="after-closing-cta" type="button" data-demo-booking="true" aria-disabled="true">Book a free 30-minute strategy session</button><p>Leave knowing what to focus on next and why. No pressure to commit.</p></div></section></main><div class="wtj-footer-component" style="width:100%;height:auto;min-width:0;position:relative;display:block;container-type:inline-size;container-name:wtj-footer"><style>
+
+@font-face {
+  font-family: 'WTJ Footer Sentient';
+  src: url('./assets/bf314fcde9b081c8.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'WTJ Footer Satoshi';
+  src: url('./assets/d492ce178ab9042b.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'WTJ Footer Satoshi';
+  src: url('./assets/6f979e75eb9d6de6.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.wtj-footer-component {
+  --after-purple: #3a1256;
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.wtj-footer-component *,
+.wtj-footer-component *::before,
+.wtj-footer-component *::after { box-sizing: border-box; }
+.wtj-footer-component a { color: inherit; text-decoration: none; }
+.wtj-footer-component button { font: inherit; }
+.wtj-footer-component :focus-visible { outline: 2px solid #eee8df; outline-offset: 5px; }
+
+.wtj-footer-component .after-footer {
+  padding-block: 64px 32px;
+  background: var(--after-purple);
+  color: #eee8df;
+  font-family: 'WTJ Footer Satoshi', sans-serif;
+  font-weight: 500;
+}
+
+.wtj-footer-component .after-footer-inner {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(24px, 4.44cqw, 64px);
+}
+
+.wtj-footer-component .after-footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(360px, 1fr);
+  align-items: start;
+  gap: 64px;
+}
+
+.wtj-footer-component .after-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.wtj-footer-component .after-footer-symbol {
+  display: block;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 25.5963px;
+  overflow: hidden;
+}
+
+/* Reveal the exact original footer symbol without editing its source image. */
+.wtj-footer-component .after-footer-symbol img {
+  display: block;
+  width: 178.3486px;
+  height: auto;
+  max-width: none;
+}
+
+.wtj-footer-component .after-footer-wordmark {
+  font-family: 'WTJ Footer Sentient', serif;
+  font-size: clamp(20px, 1.8cqw, 26px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.wtj-footer-component .after-footer-navigation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+}
+
+.wtj-footer-component .after-footer-navigation h2 {
+  margin: 0 0 16px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.wtj-footer-component .after-footer-navigation ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wtj-footer-component .after-footer-navigation li + li {
+  margin-top: 4px;
+}
+
+.wtj-footer-component .after-footer-navigation a,
+.wtj-footer-component .after-footer-navigation button {
+  display: inline-block;
+  max-width: 100%;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: rgba(238, 232, 223, 0.82);
+  font-family: 'WTJ Footer Satoshi', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+
+.wtj-footer-component .after-footer a:focus-visible,
+.wtj-footer-component .after-footer button:focus-visible {
+  outline-color: #eee8df;
+}
+
+.wtj-footer-component .after-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px 32px;
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(238, 232, 223, 0.22);
+  color: rgba(238, 232, 223, 0.72);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@container wtj-footer (max-width: 900px) {
+  .wtj-footer-component .after-footer-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .wtj-footer-component .after-footer-navigation {
+    max-width: 600px;
+  }
+}
+
+@container wtj-footer (max-width: 800px) {
+  .wtj-footer-component .after-footer-inner {
+    padding-inline: 24px;
+  }
+
+  .wtj-footer-component .after-footer-brand {
+    gap: 8px;
+  }
+
+  .wtj-footer-component .after-footer-symbol {
+    flex-basis: 24px;
+    width: 24px;
+    height: 17.0642px;
+  }
+
+  .wtj-footer-component .after-footer-symbol img {
+    width: 118.8991px;
+  }
+
+  .wtj-footer-component .after-footer-wordmark {
+    font-size: 20px;
+  }
+}
+
+@container wtj-footer (max-width: 600px) {
+  .wtj-footer-component .after-footer {
+    padding-block: 48px 28px;
+  }
+
+  .wtj-footer-component .after-footer-navigation {
+    gap: 24px;
+  }
+
+  .wtj-footer-component .after-footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 40px;
+    padding-top: 20px;
+  }
+}
+
+.wtj-footer-component .after-footer-brand {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.wtj-footer-component a[data-demo-destination] {
+  cursor: pointer;
+}
+</style><footer class="after-footer"><div class="after-footer-inner"><div class="after-footer-main"><button class="after-footer-brand" type="button" data-demo-scroll-top="true" aria-label="Worth the Journey — scroll to top"><span class="after-footer-symbol" aria-hidden="true"><img src="../assets/50c470332d3f.png" width="1080" height="155" alt=""/></span><span class="after-footer-wordmark">worth the journey</span></button><nav class="after-footer-navigation" aria-label="Footer navigation"><div><h2 id=":Rv:">Services</h2><ul aria-labelledby=":Rv:"><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/business-coaching-services">Business coaching</a></li><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/seattle-web-design-agency">Web design</a></li><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/seattle-branding-agency">Branding</a></li><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/graphic-design-services">Graphic design</a></li><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/seo-copywriting-services">SEO copywriting</a></li></ul></div><div><h2 id=":RvH1:">Resources</h2><ul aria-labelledby=":RvH1:"><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/blog">Blog</a></li><li><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/about-seattle-web-design-studio">About the team</a></li><li><button type="button" aria-disabled="true">Contact us</button></li></ul></div></nav></div><div class="after-footer-bottom"><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/home">Worth The Journey © 2026</a><a role="link" aria-disabled="true" tabindex="0" data-demo-destination="https://worththejourney.com/seattle-web-design">Based in Seattle, WA</a></div></div></footer></div></div></div></body>
+</html>
