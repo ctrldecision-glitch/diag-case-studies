@@ -284,6 +284,8 @@ function StepsFlow() {
         const namespace = "http://www.w3.org/2000/svg"
         const links = cards.slice(1).map(() => {
             const group = document.createElementNS(namespace, "g")
+            // Keep default-position circles hidden until their coordinates are ready.
+            group.style.opacity = "0"
             const path = document.createElementNS(namespace, "path")
             const start = document.createElementNS(namespace, "circle")
             const arrow = document.createElementNS(namespace, "path")
@@ -353,6 +355,7 @@ function StepsFlow() {
                 link.start.setAttribute("cy", String(y1))
                 link.arrow.setAttribute("d", "M" + (x2 - headHalf) + "," + (y2 - 2) + " L" + x2 + "," + (y2 + headTip) + " L" + (x2 + headHalf) + "," + (y2 - 2) + "Z")
                 link.arrow.style.opacity = progress >= 0.99 ? "1" : "0"
+                link.group.style.opacity = "1"
             })
 
             animationFrame = requestAnimationFrame(draw)

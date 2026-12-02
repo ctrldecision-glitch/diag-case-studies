@@ -10,14 +10,14 @@
     },
     {
       "name": "WorthTheJourneyPage.tsx",
-      "sha256": "df2c5780e77facaebcfbbffa391caecaacfbd57641d8be936d21950edf43943d"
+      "sha256": "9ce3b4c0407b1f8601792e05ab99c629e585dde064ee96dbfcd4e0672838efeb"
     }
   ],
   "runtime": {
     "react": "18.3.1",
     "reactDom": "18.3.1",
-    "file": "./assets/app-3c339db8e12ca0c4.js",
-    "sha256": "3c339db8e12ca0c4e83e510be0a7544343ef6a8dc6e29ceb7d1d1c3d8bb49800"
+    "file": "./assets/app-bc48d71665c32176.js",
+    "sha256": "bc48d71665c32176ca1357ab31e11be327807ab0724bb2bf86b232a29e5e065f"
   },
   "assets": [
     {
