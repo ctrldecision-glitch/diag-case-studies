@@ -338,34 +338,6 @@ a:focus-visible {
   outline: 2px solid #a68a5b;
   outline-offset: 5px;
 }
-.diag-case-study .case-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 40px;
-}
-.case-links a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 46px;
-  padding: 12px 18px;
-  border: 1px solid #a68a5b;
-  border-radius: 4px;
-  color: #eeece6;
-  font-size: 14px;
-  line-height: 20px;
-  font-weight: 500;
-  text-decoration: none;
-}
-.case-links a:hover {
-  background: #23231e;
-}
-.case-links a span[aria-hidden] {
-  color: #a68a5b;
-  font-size: 18px;
-}
 @container (min-width: 768px) and (max-width: 1100px) {
   .site-header__inner {
     padding-inline: 64px;
@@ -378,14 +350,6 @@ a:focus-visible {
   }
   .brand img {
     height: 17px;
-  }
-  .diag-case-study .case-links {
-    gap: 10px;
-    margin-bottom: 28px;
-  }
-  .case-links a {
-    padding: 12px 14px;
-    gap: 10px;
   }
 }
 @container (max-width: 359px) {
