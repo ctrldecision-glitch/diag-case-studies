@@ -1,4 +1,4 @@
-// Navbar behavior reused from CTRLSEQ Navbar.tsx at 19a2a78.
+// Original CTRLSEQ Navbar with case-study-only scroll hysteresis.
 (() => {
   const navbar = document.querySelector('.diag-navbar');
   const setIsHidden = hidden => navbar.classList.toggle('is-hidden', hidden);
@@ -27,7 +27,8 @@
         accumulatedDelta = 0;
       }
       accumulatedDelta += Math.abs(delta);
-      if (accumulatedDelta < 12) return;
+      const threshold = nextDirection > 0 ? 32 : 24;
+      if (accumulatedDelta < threshold) return;
       accumulatedDelta = 0;
       if (nextDirection > 0) {
         if (currentY > 96) setIsHidden(true);
