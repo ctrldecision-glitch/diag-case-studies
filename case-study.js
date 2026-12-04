@@ -65,4 +65,37 @@
   };
   prioritizeVisibleArtwork();
   window.addEventListener('resize', prioritizeVisibleArtwork, { passive: true });
+
+  // Reveal the opening artwork only after its pixels have decoded.
+  // The head timer restores ordinary rendering if this script cannot load.
+  const introRoot = document.documentElement;
+  if (introRoot.classList.contains('case-intro')) {
+    window.clearTimeout(window.caseIntroFallback);
+    const fontsReady = Promise.race([
+      document.fonts ? document.fonts.ready : Promise.resolve(),
+      new Promise(resolve => window.setTimeout(resolve, 1200)),
+    ]).catch(() => {});
+    fontsReady.then(() => introRoot.classList.add('is-type-ready'));
+    const artwork = document.querySelector('#diag-R0-before-panel > .pricing-image');
+    if (!artwork) {
+      introRoot.classList.remove('case-intro');
+      return;
+    }
+    const visibleBefore = () => Array.from(artwork.querySelectorAll('img'))
+      .find(image => getComputedStyle(image).display !== 'none');
+    const revealArtwork = () => {
+      const image = visibleBefore();
+      const decoded = image ? image.decode().catch(() => {}) : Promise.resolve();
+      Promise.all([fontsReady, decoded]).then(() => {
+        if (image !== visibleBefore()) {
+          revealArtwork();
+          return;
+        }
+        window.requestAnimationFrame(() => {
+          window.requestAnimationFrame(() => artwork.classList.add('is-image-ready'));
+        });
+      });
+    };
+    revealArtwork();
+  }
 })();
